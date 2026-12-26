@@ -16,7 +16,7 @@
 **A cross-platform Minecraft: Java Edition launcher/client for Windows and Linux. A dedicated NixOS compatibility archive is available in the shared 1.4.1 release.**
 
 Windows and Linux are first-class platforms, with their downloads and the separate NixOS archive published together in the same release. The project remains in development.
-Publisher and maintainer: **Er_Mu1**. Support/contact: **ermuuu1@gmail.com**.
+Publisher and maintainer: **Er_Mu1**. Support/contact: **Questions & support: (https://github.com/Centuria-Client/centuria-client/discussions/2)**.
 
 Originally created by **Er_Mu1**. Centuria's original code and assets are open source under the [MIT license](LICENSE). You may use, modify, redistribute and sell them; retain the license and copyright notice. No additional permission or payment to the author is required. Third-party components retain their own licenses.
 
