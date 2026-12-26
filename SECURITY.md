@@ -1,6 +1,6 @@
 # Security policy
 
-Report a suspected security issue privately to **ermuuu10@gmail.com**. Include the Centuria version/commit, operating system, affected component, expected impact and minimal reproduction steps. Use synthetic accounts and harmless sample files where possible. Do not send access/refresh tokens, passwords, session databases, complete private logs or worlds.
+Report a suspected security issue privately to **ermuuu1@gmail.com**. Include the Centuria version/commit, operating system, affected component, expected impact and minimal reproduction steps. Use synthetic accounts and harmless sample files where possible. Do not send access/refresh tokens, passwords, session databases, complete private logs or worlds.
 
 Please avoid a public issue containing an exploitable vulnerability or personal data before a fix is available. Ordinary bugs can use the [bug report form](https://github.com/ErMuuuu/centuria-client/issues/new?template=bug-report.yml). This is a small independent project; there is no guaranteed response time or bounty program.
 
